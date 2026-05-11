@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#cfcfcf"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:background="@drawable/beos_titlepill_bg"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingLeft="8dp"
+            android:paddingTop="4dp"
+            android:paddingRight="8dp"
+            android:paddingBottom="4dp">
+
+            <View
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:background="@drawable/beos_title_button_bg" />
+
+            <View
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:layout_marginStart="4dp"
+                android:background="@drawable/beos_title_button_bg" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp"
+                android:text="@string/app_name"
+                android:textColor="#111111"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <View
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:background="@drawable/beos_title_button_bg" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-1dp"
+            android:background="@drawable/beos_window_body_bg"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <TextView
+                android:id="@+id/authTitleText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/auth_title"
+                android:textColor="#111111"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/authStatusText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="#efe7d1"
+                android:padding="6dp"
+                android:text="Auth: signed out"
+                android:textColor="#7a1d47"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/authActionButton"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/beos_button_bg"
+                android:text="Login"
+                android:textAllCaps="true"
+                android:textColor="#111111" />
+
+            <TextView
+                android:id="@+id/authHintText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/auth_hint"
+                android:textColor="#444444"
+                android:textSize="12sp" />
+
+            <LinearLayout
+                android:id="@+id/apiKeyEntryRow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:visibility="gone">
+
+                <EditText
+                    android:id="@+id/apiKeyInput"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_weight="1"
+                    android:autofillHints=""
+                    android:background="#f4f4f4"
+                    android:hint="http://127.0.0.1:11434 or xai-..."
+                    android:inputType="textVisiblePassword"
+                    android:paddingLeft="10dp"
+                    android:paddingRight="10dp"
+                    android:singleLine="true"
+                    android:textColor="#111111"
+                    android:textColorHint="#666666" />
+
+                <Button
+                    android:id="@+id/apiKeySubmitButton"
+                    android:layout_width="56dp"
+                    android:layout_height="40dp"
+                    android:layout_marginStart="8dp"
+                    android:background="@drawable/beos_button_bg_pink"
+                    android:text=">>"
+                    android:textAllCaps="false"
+                    android:textColor="#111111" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/openSetupGuideButton"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/beos_button_bg"
+                android:text="Open Setup Guide"
+                android:textAllCaps="true"
+                android:textColor="#111111" />
+
+            <Button
+                android:id="@+id/signOutButton"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/beos_button_bg"
+                android:text="Sign Out"
+                android:textAllCaps="true"
+                android:textColor="#111111" />
+
+            <Button
+                android:id="@+id/overlayPermissionButton"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginTop="14dp"
+                android:background="@drawable/beos_button_bg"
+                android:text="Enable Overlay Permission"
+                android:textAllCaps="true"
+                android:textColor="#111111" />
+
+            <Button
+                android:id="@+id/startOverlayButton"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/beos_button_bg_pink"
+                android:text="Start Hitomi Overlay"
+                android:textAllCaps="true"
+                android:textColor="#111111" />
+
+            <Button
+                android:id="@+id/stopOverlayButton"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/beos_button_bg"
+                android:text="Stop Hitomi Overlay"
+                android:textAllCaps="true"
+                android:textColor="#111111" />
+
+            <TextView
+                android:id="@+id/termuxStatusText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:background="#efe7d1"
+                android:padding="6dp"
+                android:text="Termux: checking..."
+                android:textColor="#1f3552"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/termuxOptionalHelpText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:background="#f7f0de"
+                android:padding="6dp"
+                android:text="Optional (superusers): connect Termux so Hitomi can run Linux-like commands on your phone."
+                android:textColor="#5f3b3b"
+                android:textSize="12sp" />
+
+            <Button
+                android:id="@+id/termuxInstallButton"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/beos_button_bg"
+                android:text="Install Termux (F-Droid)"
+                android:textAllCaps="true"
+                android:textColor="#111111" />
+
+            <Button
+                android:id="@+id/termuxEnableButton"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/beos_button_bg"
+                android:text="Enable Termux Shell Tools"
+                android:textAllCaps="true"
+                android:textColor="#111111" />
+
+            <Button
+                android:id="@+id/termuxOpenButton"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/beos_button_bg"
+                android:text="Open Termux"
+                android:textAllCaps="true"
+                android:textColor="#111111" />
+
+            <Button
+                android:id="@+id/termuxTestButton"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/beos_button_bg"
+                android:text="Test Termux Command"
+                android:textAllCaps="true"
+                android:textColor="#111111" />
+
+            <LinearLayout
+                android:id="@+id/termuxSetupPanel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="#efe7d1"
+                android:orientation="vertical"
+                android:padding="8dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/termuxSetupHelpText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="In Termux, run setup command, then fully close and reopen Termux, then tap Test Termux Command."
+                    android:textColor="#1f1f1f"
+                    android:textSize="12sp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/termuxSetupCommandText"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:background="#f4f4f4"
+                        android:padding="8dp"
+                        android:textColor="#111111"
+                        android:textIsSelectable="true"
+                        android:textSize="12sp"
+                        android:typeface="monospace" />
+
+                    <Button
+                        android:id="@+id/termuxSetupCopyButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="36dp"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/beos_button_bg"
+                        android:text="Copy"
+                        android:textAllCaps="false"
+                        android:textColor="#111111" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/statusText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="#f4f4f4"
+                android:padding="6dp"
+                android:text="Status: waiting"
+                android:textColor="#1f1f1f"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
